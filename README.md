@@ -1,21 +1,93 @@
-# Student Score Predictor
+<div align="center">
 
-A Python machine learning project that predicts student academic scores based on study-related features and historical data.
+# 🎓 Student Score Predictor
 
-## Overview
+### Machine Learning Academic Performance Prediction
 
-This project builds a predictive model to estimate student performance, helping educators and learners explore how study habits and inputs relate to exam or course scores.
+**Analyze Study Habits • Train Predictive Models • Estimate Student Scores**
 
-## Key Features
+<br>
 
-- Data preprocessing and exploratory analysis in Python
-- Supervised machine learning model for score prediction
-- Clear evaluation and straightforward local execution
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Machine Learning](https://img.shields.io/badge/Domain-Machine%20Learning-green)
+![Scikit-Learn](https://img.shields.io/badge/Library-Scikit--Learn-orange)
+![Pandas](https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy-purple)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-## Getting Started
+<br>
 
-1. **Clone the repository:**
+> **A supervised machine learning pipeline designed to analyze study-related features and accurately predict student exam scores.**
 
-   ```bash
-   git clone [https://github.com/swathid17/student-score-predictor.git](https://github.com/swathid17/student-score-predictor.git)
-   cd student-score-predictor
+</div>
+
+---
+
+## 📌 Overview
+
+**Student Score Predictor** is a Python-based machine learning project that models the relationship between student academic inputs—such as study hours, attendance, prior scores, and preparation habits—and final exam performance.
+
+By combining data preprocessing, exploratory analysis, and regression modeling, the project provides a clean, reproducible workflow for evaluating academic performance patterns and generating score predictions.
+
+---
+
+## 💡 Why Student Score Predictor?
+
+Understanding academic performance requires looking at multiple contributing factors together rather than relying on rough intuition.
+
+| Component | Purpose |
+|---|---|
+| 🧹 Data Preprocessing | Cleans raw student records, handles missing values, and encodes features |
+| 📊 Exploratory Analysis | Visualizes correlations between study habits and academic scores |
+| 🤖 Regression Modeling | Trains supervised ML models to predict continuous score outcomes |
+| 📈 Model Evaluation | Measures prediction accuracy using standard regression metrics |
+
+---
+
+## 🧠 Core Capabilities
+
+### 📊 1. Exploratory Data Analysis (EDA)
+
+- Distribution analysis of student scores and study inputs
+- Correlation inspection across key academic features
+- Identification of trends, outliers, and feature relationships
+
+### ⚙️ 2. Feature Engineering & Preprocessing
+
+- Handling missing or inconsistent data entries
+- Encoding categorical attributes and scaling numerical features
+- Splitting datasets into training and testing subsets for unbiased evaluation
+
+### 🎯 3. Predictive Modeling & Evaluation
+
+- Supervised regression training using Scikit-Learn
+- Evaluation using metrics such as **R² Score**, **Mean Absolute Error (MAE)**, and **Root Mean Squared Error (RMSE)**
+- Inference pipeline to predict scores for new student inputs
+
+---
+
+## 🏗️ System Architecture
+
+```text
+Student Dataset (CSV / Records)
+              │
+              ▼
+    Data Cleaning & Preprocessing
+              │
+              ▼
+   Feature Engineering & Splitting
+              │
+              ▼
+     ┌────────┴────────┐
+     │                 │
+     ▼                 ▼
+Exploratory       Regression
+  Analysis         Training
+     │                 │
+     └────────┬────────┘
+              │
+              ▼
+      Model Evaluation
+    (R² / MAE / RMSE)
+              │
+              ▼
+   Predicted Student Score
